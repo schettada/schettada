@@ -10,7 +10,7 @@ This repository hosts my résumé website and GitHub profile README. The site in
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page content, responsive layout, illustration, print styles and structured data |
+| `favicon.svg` | SC monogram for browser tabs |\n| `index.html` | Page content, responsive layout, illustration, print styles and structured data |
 | `robots.txt`, `sitemap.xml` | Search indexing and discovery |
 | `modified.js` | Last update timestamp displayed in Mountain Time |
 | `worker.js` | HTTP request handling, caching and redirects |
@@ -23,6 +23,6 @@ From the repository root, run `node stamp.mjs` with Node.js 22 or later. Open `i
 
 ## Deployment
 
-Push changes to `main` first. Deploy the committed revision from the repository root using `npx wrangler deploy`. Wrangler runs `node stamp.mjs` before deployment. Only the four public site files are bundled. Keep the generated `bundle.mjs` and Cloudflare credentials out of Git.
+Push changes to `main` first. Deploy the committed revision from the repository root using `npx wrangler deploy`. Wrangler runs `node stamp.mjs` before deployment. Only the five public site files are bundled. Keep the generated `bundle.mjs` and Cloudflare credentials out of Git.
 
 Cloudflare Workers Builds automatically deploys pushes to `main` from the repository root. Cloudflare manages both custom domains for `schettada`. Verify [the homepage](https://schettada.com/), the [www redirect](https://www.schettada.com/), [robots.txt](https://schettada.com/robots.txt) and [sitemap](https://schettada.com/sitemap.xml) after deployment.
