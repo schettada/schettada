@@ -25,4 +25,4 @@ From the repository root, run `node stamp.mjs` with Node.js 22 or later. Open `i
 
 Push changes to `main` first. Deploy the committed revision from the repository root using `npx wrangler deploy`. Wrangler runs `node stamp.mjs` before deployment. Only the four public site files are bundled. Keep the generated `bundle.mjs` and Cloudflare credentials out of Git.
 
-Cloudflare manages the routes for `schettada-resume`. Verify [the homepage](https://schettada.com/), the [www redirect](https://www.schettada.com/), [robots.txt](https://schettada.com/robots.txt) and [sitemap](https://schettada.com/sitemap.xml) after deployment.
+Cloudflare Workers Builds automatically deploys pushes to `main` from the repository root. Cloudflare manages both custom domains for `schettada`. Verify [the homepage](https://schettada.com/), the [www redirect](https://www.schettada.com/), [robots.txt](https://schettada.com/robots.txt) and [sitemap](https://schettada.com/sitemap.xml) after deployment.

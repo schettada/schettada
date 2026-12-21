@@ -28,8 +28,28 @@ footer{display:block;padding:48px 0 25px}.linkedin{display:flex;align-items:cent
 #badges .cred p,#badges .cred a:not(.seal){grid-column:1/-1}
 #badges .cred p{margin-top:4px}
 @media screen{#badges{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}}
- .seal img{object-fit:contain;display:block}#badges .plain>*{grid-column:1/-1}.note{font-size:13px;color:#52656a}@media print{.seal,.note{display:none}}</style></head><body>
-<header><a class=mark href="#home" aria-label="Sooraj Chettada home">SC<span>.</span></a><button class=menu aria-expanded=false onclick="this.setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('open'))">Menu ☰</button><nav onclick="this.classList.remove('open');document.querySelector('.menu').setAttribute('aria-expanded',false)"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#education">Education</a></nav><a class=btn href="#contact">Get in touch ↗</a></header>
+ .seal img{object-fit:contain;display:block}#badges .plain>*{grid-column:1/-1}.note{font-size:13px;color:#52656a}@media print{.seal,.note{display:none}}@media screen{
+.github,.menu,.up{place-items:center;width:44px;height:44px}
+.github{display:grid;margin-left:auto}
+header nav{margin-left:auto}
+.mobile-contact{display:none}
+.up{display:grid;position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));border:1px solid #ffffff80;border-radius:50%;color:white;background:#123640;box-shadow:0 3px 14px #102f3833;z-index:4}
+.up:hover{background:#ad4022;color:white}
+.up[hidden]{display:none}
+@media(max-width:940px){
+header{height:68px;gap:4px}
+header>.btn{display:none}
+.menu{display:grid;order:2;margin:0}
+nav{display:none;position:absolute;top:67px;left:0;right:0;background:#faf9f4;padding:8px 5.5% 18px;box-shadow:0 12px 16px #102f3815;z-index:5}
+nav.open{display:grid;gap:0}
+nav a{padding:11px 0;border-top:1px solid #dedfd5}
+.mobile-contact{display:block;color:#a53e20}
+footer{padding-right:56px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+}
+@media print{.up{display:none}}</style></head><body>
+<header id="top"><a class=mark href="#home" aria-label="Sooraj Chettada home">SC<span>.</span></a><button class="menu" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button><nav id="navigation"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a><a href="#education">Education</a><a class="mobile-contact" href="#contact">Get in touch ↗</a></nav><a class="github" aria-label="View website source on GitHub" title="View on GitHub" href="https://github.com/schettada/schettada" target="_blank" rel="noopener"><svg width="25" height="25" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a><a class=btn href="#contact">Get in touch ↗</a></header>
 <div class=hero id=home><div class=intro>
 <svg class=art viewBox="0 0 760 630" preserveAspectRatio="none" aria-hidden=true>
 <defs><linearGradient id=fade><stop stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white"/></linearGradient><mask id=m><rect width="100%" height="100%" fill="url(#fade)"/></mask></defs>
@@ -47,6 +67,16 @@ footer{display:block;padding:48px 0 25px}.linkedin{display:flex;align-items:cent
 <section id=education class=split><div><small>05 / Studies</small><h2>Education</h2></div><div><div class=job><time>2006 – 2010</time><h3>MS in Software Engineering</h3><p>Birla Institute of Technology and Science, Pilani</p></div><div class=job><time>2003 – 2006</time><h3>BSc in Electronics</h3><p>University of Calicut</p></div></div></section></main>
 <div class=end id=contact><footer><div class=row><h2>Get in touch</h2><a class=linkedin href="https://www.linkedin.com/in/soorajchettada/" target="_blank" rel="noopener" aria-label="Connect with Sooraj Chettada on LinkedIn"><svg viewBox="0 0 24 24" width="38" height="38" fill="#0a66c2" aria-hidden="true"><path d="M20.45 20.45H16.9v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg><span>Sooraj Chettada<br><strong>Connect on LinkedIn ↗</strong></span></a></div>
 <div class="row legal"><span>© <span id=year></span> Sooraj Chettada. All rights reserved.</span><span>Last updated <time id=modified></time></span></div></footer></div>
+<a class="up" href="#top" hidden aria-label="Back to top" title="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+<script>
+const toggle=document.querySelector('.menu'),nav=document.querySelector('nav'),up=document.querySelector('.up');
+function menuOpen(state){toggle.setAttribute('aria-expanded',String(state));nav.classList.toggle('open',state)}
+toggle.onclick=()=>menuOpen(!nav.classList.contains('open'));
+document.addEventListener('click',e=>{if(!toggle.contains(e.target))menuOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menuOpen(false);toggle.focus()}});
+function updateArrow(){up.hidden=scrollY<250}
+addEventListener('scroll',updateArrow,{passive:true});updateArrow();
+</script>
 <script src="modified.js"></script><script>
 const localDate=options=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',...options});
 document.getElementById('year').textContent=localDate({year:'numeric'}).format(new Date());
